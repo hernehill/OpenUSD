@@ -26,10 +26,13 @@ public:
     
     ~Exec_TimeComputationDefinition() override;
 
-    const Exec_InputKeyVector &GetInputKeys() const override;
+    Exec_InputKeyVector GetInputKeys(
+        const EsfObjectInterface &providerObject,
+        EsfJournal *journal) const override;
 
     VdfNode *CompileNode(
-        const EsfJournal &nodeJournal,
+        const EsfObjectInterface &providerObject,
+        EsfJournal *nodeJournal,
         Exec_Program *program) const override;
 };
 
