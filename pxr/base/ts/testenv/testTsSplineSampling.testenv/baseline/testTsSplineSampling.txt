@@ -100,7 +100,7 @@ Knot:
   post-tan slope 0
 
 ------------------------------------------------------------------------
-Test Case 4: Sample([1, 5], 125, 500, 1)
+Test Case 4: Sample<float, GfVec2f>([1, 5], 125, 500, 1)
 0: (source n/a)
     (1, 1)
     (1.25, 1.23095703125)
@@ -125,7 +125,7 @@ Test Case 4: Sample([1, 5], 125, 500, 1)
     (4.75, 2.00341796875)
     (5, 2)
 
-Test Case 5: Sample([-5, 11], 125, 500, 10)
+Test Case 5: Sample<pxr_half::half, GfVec2h>([-5, 11], 125, 500, 10)
 0: (source n/a)
     (-5, 1)
     (1, 1)
@@ -138,7 +138,7 @@ Test Case 5: Sample([-5, 11], 125, 500, 10)
     (5, 2)
     (11, 2)
 
-Test Case 6: Sample([2, 4], 125, 500, 0.5)
+Test Case 6: Sample<double, GfVec2d>([2, 4], 125, 500, 0.5)
 0: (source n/a)
     (2, 1.71875)
     (2.125, 1.77398681640625)
@@ -394,7 +394,7 @@ Knot:
   post-tan slope 0
 
 ------------------------------------------------------------------------
-Test Case 13: Sample([1, 4], 166.667, 500, 1)
+Test Case 13: Sample<float, GfVec2f>([1, 4], 166.667, 500, 1)
 0: (source n/a)
     (1, 1)
     (1.03125, 0.9953002929687499)
@@ -446,7 +446,7 @@ Test Case 13: Sample([1, 4], 166.667, 500, 1)
     (3.96875, 1.98956298828125)
     (4, 2)
 
-Test Case 14: Sample([-3.5, 8.5], 166.667, 500, 10)
+Test Case 14: Sample<pxr_half::half, GfVec2h>([-3.5, 8.5], 166.667, 500, 10)
 0: (source n/a)
     (-3.5, 1)
     (1, 1)
@@ -467,7 +467,7 @@ Test Case 14: Sample([-3.5, 8.5], 166.667, 500, 10)
     (4, 2)
     (8.5, 2)
 
-Test Case 15: Sample([1.75, 3.25], 166.667, 500, 0.5)
+Test Case 15: Sample<double, GfVec2d>([1.75, 3.25], 166.667, 500, 0.5)
 0: (source n/a)
     (1.75, 1.796875)
     (1.75, 1.796875)
@@ -4669,7 +4669,7 @@ Knot:
   post-tan slope 0
 
 ------------------------------------------------------------------------
-Test Case 124: SampleWithSources([1, 5], 125, 500, 1)
+Test Case 124: SampleWithSources<float, GfVec2f>([1, 5], 125, 500, 1)
 0: (TsSourceKnotInterp)
     (1, 1)
     (1.25, 1.23095703125)
@@ -4694,7 +4694,7 @@ Test Case 124: SampleWithSources([1, 5], 125, 500, 1)
     (4.75, 2.00341796875)
     (5, 2)
 
-Test Case 125: SampleWithSources([-5, 11], 125, 500, 10)
+Test Case 125: SampleWithSources<pxr_half::half, GfVec2h>([-5, 11], 125, 500, 10)
 0: (TsSourcePreExtrap)
     (-5, 1)
     (1, 1)
@@ -4711,7 +4711,7 @@ Test Case 125: SampleWithSources([-5, 11], 125, 500, 10)
     (5, 2)
     (11, 2)
 
-Test Case 126: SampleWithSources([2, 4], 125, 500, 0.5)
+Test Case 126: SampleWithSources<double, GfVec2d>([2, 4], 125, 500, 0.5)
 0: (TsSourceKnotInterp)
     (2, 1.71875)
     (2.125, 1.77398681640625)
@@ -4975,7 +4975,7 @@ Knot:
   post-tan slope 0
 
 ------------------------------------------------------------------------
-Test Case 133: SampleWithSources([1, 4], 166.667, 500, 1)
+Test Case 133: SampleWithSources<float, GfVec2f>([1, 4], 166.667, 500, 1)
 0: (TsSourceKnotInterp)
     (1, 1)
     (1.03125, 0.9953002929687499)
@@ -5027,7 +5027,7 @@ Test Case 133: SampleWithSources([1, 4], 166.667, 500, 1)
     (3.96875, 1.98956298828125)
     (4, 2)
 
-Test Case 134: SampleWithSources([-3.5, 8.5], 166.667, 500, 10)
+Test Case 134: SampleWithSources<pxr_half::half, GfVec2h>([-3.5, 8.5], 166.667, 500, 10)
 0: (TsSourcePreExtrap)
     (-3.5, 1)
     (1, 1)
@@ -5052,7 +5052,7 @@ Test Case 134: SampleWithSources([-3.5, 8.5], 166.667, 500, 10)
     (4, 2)
     (8.5, 2)
 
-Test Case 135: SampleWithSources([1.75, 3.25], 166.667, 500, 0.5)
+Test Case 135: SampleWithSources<double, GfVec2d>([1.75, 3.25], 166.667, 500, 0.5)
 0: (TsSourceKnotInterp)
     (1.75, 1.796875)
     (1.75, 1.796875)
