@@ -32,7 +32,9 @@ private_build_requires = [
 ]
 
 variants = [
-    ["python-3.13"],
+    ["python-3.9", "PySide2"],
+    ["python-3.10", "PySide2"],
+    ["python-3.11.9", "PySide6"],  # Maya 2026: undefined symbol _PyModule_add issue
 ]
 
 def commands():
@@ -43,15 +45,7 @@ def commands():
     env.USD_LIBRARY_DIR = "{root}/lib"
     env.PATH.append("{root}/bin")
     env.PATH.append("{root}/lib")
-    env.LD_LIBRARY_PATH.append("{root}/bin")
-    env.LD_LIBRARY_PATH.append("{root}/lib")
-
-    if "python" in resolve:
-        python_ver = resolve["python"].version
-        if python_ver.major == 3:
-            if python_ver.minor == 13:
-                env.USD_PYTHON_DIR = "{root}/lib/python3.13/site-packages"
-                env.PYTHONPATH.append("{root}/lib/python3.13/site-packages")
+    env.PYTHONPATH.append("{root}/lib/python")
 
 
 uuid = "repository.OpenUSD"
