@@ -105,6 +105,9 @@ TsSpline TsTest_TsEvaluator::SplineDataToSpline(
     TsAntiRegressionAuthoringSelector selector(TsAntiRegressionNone);
 
     TsSpline spline(valueType);
+    if (data.GetIsHermite()) {
+        spline.SetCurveType(TsCurveTypeHermite);
+    }
 
     spline.SetPreExtrapolation(_MakeExtrap(data.GetPreExtrapolation()));
     spline.SetPostExtrapolation(_MakeExtrap(data.GetPostExtrapolation()));
