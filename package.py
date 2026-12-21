@@ -1,6 +1,6 @@
 name = "usd"
 
-version = "26.08.hh.1.0.0"
+version = "26.08.hh.1.0.1"
 
 authors = [
     "Pixar",
@@ -48,7 +48,7 @@ def commands():
     env.LIB.append("{root}/lib")
     env.LD_LIBRARY_PATH.append("{root}/lib")
     env.LD_LIBRARY_PATH.append("{root}/plugin/usd")
-    env.PYTHONPATH.append("{root}/lib/python")
+    env.PYTHONPATH.append("{root}/lib/site-packages")
 
     # Give Tf's WindowsImportWrapper a curated DLL search list instead of
     # letting it walk the full pipeline PATH.
